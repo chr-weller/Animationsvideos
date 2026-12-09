@@ -347,5 +347,29 @@
       // Setup base64 videos
       Reveal.on( 'ready', fixBase64VideoBackground );
     </script>
-  </body>
+  <!-- b64-video-fix -->
+<script>
+  // Zusatz: eingebettete Hintergrundvideos zuverlässig reparieren, auch auf später nachgeladenen Folien
+  (function () {
+    function repair(video) {
+      if (video.getAttribute('src')) return;
+      var s = video.querySelectorAll('source');
+      if (s.length >= 2 && /^data:video.*;base64$/.test(s[0].getAttribute('src') || '')) {
+        video.setAttribute('src', s[0].getAttribute('src') + ',' + s[1].getAttribute('src'));
+        var cur = Reveal.getCurrentSlide();
+        if (cur && cur.slideBackgroundContentElement && cur.slideBackgroundContentElement.contains(video)) {
+          var p = video.play(); if (p && p.catch) p.catch(function () {});
+        }
+      }
+    }
+    function scan() { Reveal.getBackgroundsElement().querySelectorAll('video').forEach(repair); }
+    function init() {
+      scan();
+      new MutationObserver(scan).observe(Reveal.getBackgroundsElement(), { childList: true, subtree: true });
+      Reveal.on('slidechanged', scan);
+    }
+    if (Reveal.isReady()) init(); else Reveal.on('ready', init);
+  })();
+</script>
+</body>
 </html>
