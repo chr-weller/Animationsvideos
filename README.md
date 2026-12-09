@@ -10,5 +10,6 @@ Die Startseite zeigt eine Auswahl mit Vorschaubildern; jedes Video hat eine eige
 |---|---|---|---|
 | Ableitung über die Umkehrfunktion | `ableitung-umkehrfunktion.html` | `Animation-AbleitungUmkehrfunktion.mp4` | 4:39 min |
 | Lineare Approximation der Wurzelfunktion | `lineare-approximation.html` | `Animation-LineareApproximation.mp4` | 3:46 min |
+| Wurzelschnecke | `wurzelschnecke.html` | `Animation-Wurzelschnecke.mp4` | 0:48 min |
 
 Gemeinsame Gestaltung: `video.css` · Vorschaubilder: `vorschau/`
