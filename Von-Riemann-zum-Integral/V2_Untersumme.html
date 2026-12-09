@@ -386,10 +386,10 @@
         }
       }
     }
-    function scan() { Reveal.getBackgroundsElement().querySelectorAll('video').forEach(repair); }
+    function scan() { document.querySelectorAll('.reveal video').forEach(repair); }
     function init() {
       scan();
-      new MutationObserver(scan).observe(Reveal.getBackgroundsElement(), { childList: true, subtree: true });
+      new MutationObserver(scan).observe(document.querySelector('.reveal'), { childList: true, subtree: true });
       Reveal.on('slidechanged', scan);
     }
     if (Reveal.isReady()) init(); else Reveal.on('ready', init);
