@@ -12,4 +12,19 @@ Die Startseite zeigt eine Auswahl mit Vorschaubildern; jedes Video hat eine eige
 | Lineare Approximation der Wurzelfunktion | `lineare-approximation.html` | `Animation-LineareApproximation.mp4` | 3:46 min |
 | Wurzelschnecke | `wurzelschnecke.html` | `Animation-Wurzelschnecke.mp4` | 0:48 min |
 
-Gemeinsame Gestaltung: `video.css` · Vorschaubilder: `vorschau/`
+## Von Riemann zum Integral (Unterordner `Von-Riemann-zum-Integral/`)
+
+Klick-Präsentationen (Manim Slides, benötigen Internet für reveal.js), Auswahl unter
+https://chr-weller.github.io/Animationsvideos/Von-Riemann-zum-Integral/
+
+| Teil | Datei |
+|---|---|
+| 1 · Obersumme | `V1_Obersumme.html` |
+| 2 · Untersumme | `V2_Untersumme.html` |
+| 3 · Mittelsumme | `V3_Mittelsumme.html` |
+| 4 · Trapezsumme | `V4_Trapezsumme.html` |
+| 5 · Einschachtelung | `V5_Einschachtelung.html` |
+| 6 · Negative Funktionswerte | `V6_NegativeWerte.html` |
+| 7 · Kontext: Weg aus Geschwindigkeit | `V7_KontextWeg.html` |
+
+Gemeinsame Gestaltung: `video.css` · Vorschaubilder: `vorschau/` bzw. `Von-Riemann-zum-Integral/vorschau/`
